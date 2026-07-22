@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultura y Comunidad Lenca</title>
+    
+    <!-- Fuente desde Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Estilos CSS integrados -->
+    <style>
+        /* RESETEO BÁSICO Y VARIABLES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* Paleta de colores pastel */
+            --color-fondo: #FAF8F5;          /* Crema suave */
+            --color-primario: #B8D8D8;       /* Menta pastel */
+            --color-secundario: #E8D5C4;     /* Arena pastel */
+            --color-acento: #D8A7B1;         /* Rosa arcilla pastel */
+            --color-texto: #4A4E69;          /* Gris oscuro para lectura */
+            --color-blanco: #FFFFFF;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+            line-height: 1.8;
+        }
+
+        /* BARRA DE NAVEGACIÓN EN LÍNEA */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: var(--color-blanco);
+            padding: 1.2rem 2rem;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            z-index: 100;
+        }
+
+        .logo {
+            font-weight: 600;
+            font-size: 1.4rem;
+            color: var(--color-texto);
+        }
+
+        .navbar ul {
+            display: flex;
+            list-style: none;
+        }
+
+        .navbar li {
+            margin-left: 1.5rem;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: var(--color-texto);
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+
+        .navbar a:hover {
+            color: var(--color-acento);
+        }
+
+        /* SECCIÓN DE BIENVENIDA (HERO) */
+        .hero-section {
+            background-color: var(--color-primario);
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        /* SECCIONES GENERALES */
+        .content-section {
+            padding: 4rem 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: justify;
+        }
+
+        .content-section h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .content-section p {
+            margin-bottom: 1.5rem;
+            text-indent: 1.5rem;
+        }
+
+        .alt-bg {
+            background-color: var(--color-secundario);
+            border-radius: 12px;
+            padding: 4rem 2rem;
+        }
+
+        /* TARJETAS DE CULTURA Y DETALLES */
+        .cards-container {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background-color: var(--color-blanco);
+            padding: 2rem;
+            border-radius: 10px;
+            flex: 1;
+            min-width: 280px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.04);
+            text-align: justify;
+        }
+
+        .card h3 {
+            margin-bottom: 1rem;
+            color: var(--color-texto);
+            text-align: center;
+        }
+
+        .card p {
+            text-indent: 0;
+            font-size: 0.95rem;
+        }
+
+        /* SECCIÓN DEL CÓDIGO QR */
+        .qr-section {
+            background-color: var(--color-blanco);
+            border: 2px dashed var(--color-acento);
+            border-radius: 12px;
+            padding: 2rem;
+            max-width: 400px;
+            margin: 3rem auto 1rem auto;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+        }
+
+        .qr-section h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--color-texto);
+        }
+
+        .qr-section p {
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            text-indent: 0;
+        }
+
+        .qr-code-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 8px;
+            border: 1px solid var(--color-secundario);
+            padding: 5px;
+            background-color: #ffffff;
+        }
+
+        /* PIE DE PÁGINA PERSONALIZADO */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: var(--color-blanco);
+            font-size: 0.95rem;
+            margin-top: 2rem;
+        }
+
+        footer strong {
+            color: var(--color-texto);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado y Navegación Principal -->
+    <header class="navbar">
+        <div class="logo">Pueblo Lenca</div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#historia">Historia</a></li>
+                <li><a href="#ubicacion">Ubicación</a></li>
+                <li><a href="#cultura">Cultura</a></li>
+                <li><a href="#qr">QR</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección de Bienvenida (Hero) -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-content">
+            <h1>La Riqueza Histórica de la Etnia Lenca</h1>
+            <p>Monografía e investigación completa sobre el legado, la identidad y las costumbres de la comunidad Lenca.</p>
+        </div>
+    </section>
+
+    <!-- Sección: Historia -->
+    <section id="historia" class="content-section">
+        <h2>Historia y Origen Ancestral</h2>
+        <p>Los Lencas constituyen uno de los pueblos originarios más antiguos e importantes de la región mesoamericana. Antes de la llegada de las expediciones colonizadoras europeas durante el siglo XVI, la población Lenca se estructuraba en diversas confederaciones o cacicazgos principales, entre los que destacaban los Care, Cerquín, Potón y Lenca propiamente dichos. Cada grupo mantenía sus propias autoridades y demarcaciones territoriales, compartiendo elementos culturales y lingüísticos afines.</p>
+        
+        <p>Durante el periodo de la conquista española, la comunidad Lenca protagonizó una de las resistencias indígenas más prolongadas y organizadas del continente. El centro estratégico de esta resistencia se situó en la fortaleza natural del Peñol de Cerquín, donde el Cacique Lempira logró unificar a más de doscientos pueblos indígenas en una alianza defensiva sin precedentes. Su valentía y liderazgo durante el conflicto militar consolidaron su figura como el máximo símbolo histórico de soberanía, dignidad y resistencia para la nación.</p>
+
+        <p>A pesar de los profundos procesos de transformación social, cultural y demográfica ocurridos durante los siglos posteriores, las comunidades lencas han preservado de generación en generación la memoria colectiva de sus antepasados, defendiendo sus tierras comunales, sus métodos agrícolas tradicionales y sus valores de cooperación mutua.</p>
+    </section>
+
+    <!-- Sección: Ubicación -->
+    <section id="ubicacion" class="content-section alt-bg">
+        <h2>Ubicación Geográfica y Territorio</h2>
+        <p>El asentamiento territorial del pueblo Lenca abarca una extensa región montañosa caracterizada por altos valles y bosques de pino y roble en el centro-occidente y sur de Honduras, así como en áreas fronterizas del oriente de El Salvador.</p>
+        
+        <p>En el territorio hondureño, la mayor concentración de la población Lenca reside en los departamentos de Intibucá, Lempira y La Paz, extendiéndose también a sectores rurales de Santa Bárbara, Comayagua y Valle. Esta geografía accidentada ha influido de manera directa en sus dinámicas socioeconómicas, su arquitectura rural y el aislamiento protector de muchas de sus tradiciones.</p>
+    </section>
+
+    <!-- Sección: Cultura y Tradiciones -->
+    <section id="cultura" class="content-section">
+        <h2>Manifestaciones Culturales, Gastronomía y Arte</h2>
+        <p>La cultura Lenca es una expresión rica en espiritualidad, arte utilitario y cohesión comunitaria. Sus prácticas ancestrales combinan el respeto supremo por el entorno natural con celebraciones de carácter social que reafirman la solidaridad entre pueblos hermanos.</p>
+
+        <div class="cards-container">
+            <article class="card">
+                <h3>Manifestaciones Culturales</h3>
+                <p>Una de las ceremonias espirituales más significativas es <strong>"La Compostura"</strong>, un ritual de agradecimiento y pedimento a la Madre Tierra en el que se ofrecen rezos, copal y alimentos antes de la siembra o construcción. Asimismo, el ritual del <strong>Guancasco</strong> consiste en el encuentro pacífico entre dos pueblos vecinos para renovar pactos de paz y hermandad.</p>
+            </article>
+
+            <article class="card">
+                <h3>Gastronomía Tradicional</h3>
+                <p>La alimentación Lenca gira en torno al maíz, considerado un grano sagrado. Entre sus platillos destacan los <em>tamales de pisque</em>, las <em>tikukas</em> y sopas tradicionales como la de gallina india o de milpa. Entre sus bebidas artesanales sobresalen la <em>chicha de maíz fermentado</em>, el <em>atol shuco</em> y los licores de frutas artesanales de papa y mora propios de las zonas frías de Intibucá.</p>
+            </article>
+
+            <article class="card">
+                <h3>Vestimenta e Indumentaria</h3>
+                <p>El traje tradicional femenino se distingue por sus vistosos vestidos confeccionados en telas de colores muy vivos y contrastantes (como el rojo, azul, verde y amarillo pastel en diseños modernos), complementados con pañuelos estampados en la cabeza y delantales bordados. Los hombres suelen vestir camisas de manta blanca o tonos claros, pantalones oscuros y sombreros de palma tejidos a mano.</p>
+            </article>
+
+            <article class="card">
+                <h3>Música y Expresión Artística</h3>
+                <p>La música autóctona Lenca acompaña tanto las festividades religiosas como los eventos sociales. Se interpreta con instrumentos tradicionales como la <em>caramba</em>, el pito de carrizo, los tambores de cuero y la marimba. Sus piezas musicales y danzas folclóricas escenifican pasajes de la vida campesina y la armonía con la naturaleza.</p>
+            </article>
+
+            <article class="card">
+                <h3>Alfarería Lenca</h3>
+                <p>La alfarería tradicional es un arte transmitido fundamentalmente por las mujeres lencas (conocidas como las alfareras de la comunidad). Utilizan barro modelado a mano y técnicas ancestrales sin moldes industriales, decorando los cántaros, vasijas y platos con tinte de barro negro y motivos geométricos característicos.</p>
+            </article>
+
+            <article class="card">
+                <h3>Ruta Turística Lenca</h3>
+                <p>El territorio Lenca ofrece un valioso circuito turístico y cultural. Incluye destinos como <strong>Gracias (Lempira)</strong>, famosa por sus fuentes termales y el Parque Nacional Celaque; <strong>La Esperanza (Intibucá)</strong>, conocida por sus telares artesanales y su clima fresco de montaña; y <strong>Marcala (La Paz)</strong>, reconocida mundialmente por su producción cafetalera de alta calidad.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Sección del Código QR -->
+    <section id="qr" class="qr-section">
+        <h3>Acceso Móvil</h3>
+        <p>Escanea este código QR con la cámara de tu teléfono para acceder al sitio web:</p>
+        
+        <!-- Elemento de imagen donde JavaScript colocará el código QR -->
+        <img id="qr-img" class="qr-code-img" src="" alt="Código QR del sitio web">
+    </section>
+
+    <!-- Pie de página con créditos personalizados y año 2026 -->
+    <footer>
+        <p>&copy; 2026 - Proyecto Educativo sobre la Etnia Lenca.</p>
+        <p><strong>Desarrollado por Anthony, 10° de informática.</strong></p>
+    </footer>
+
+    <!-- Script en JavaScript para generar el Código QR -->
+    <script>
+        // 1. Obtenemos la dirección URL actual donde se ejecuta la página web
+        const urlActual = window.location.href;
+
+        // 2. Definimos las dimensiones y la API encargada de crear el QR
+        const tamano = "200x200";
+        const urlAPI = `https://api.qrserver.com/v1/create-qr-code/?size=${tamano}&data=${encodeURIComponent(urlActual)}`;
+
+        // 3. Asignamos la URL generada al atributo 'src' de la imagen
+        document.getElementById("qr-img").src = urlAPI;
+    </script>
+
+</body>
+</html>
